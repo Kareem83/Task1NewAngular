@@ -1,0 +1,25 @@
+.custom-carousel {
+    width: 80%;
+    margin: auto;
+}
+
+.custom-carousel .carousel-item {
+    height: 400px;
+    /* غير الرقم ده حسب ما تحب */
+}
+
+.custom-carousel img {
+    height: 100%;
+    object-fit: cover;
+    /* أهم سطر */
+}
+
+
+.custom-carousel {
+    width: 80%;
+    margin: 30px auto;
+    border: 5px solid #ddd;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
